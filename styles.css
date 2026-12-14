@@ -267,14 +267,18 @@ figcaption {
   object-position: right center;
 }
 
-.mechanism-video {
-  max-width: 620px;
+.mechanism-videos {
+  display: grid;
+  grid-template-columns: minmax(0, 0.895fr) minmax(0, 1.1fr);
+  gap: 24px;
+  max-width: 940px;
   margin-top: 34px;
   margin-right: auto;
   margin-left: auto;
 }
 
-.mechanism-video video {
+.mechanism-videos video {
+  display: block;
   width: 100%;
   border-radius: 6px;
 }
@@ -413,7 +417,8 @@ footer a { color: var(--link); }
   .affiliations span { display: block; }
   .section { padding-top: 48px; }
   .section-rule { margin-top: 42px; }
-  .video-grid-three {
+  .video-grid-three,
+  .mechanism-videos {
     grid-template-columns: 1fr;
   }
 

@@ -59,7 +59,7 @@
             <a class="publication-link" href="https://arxiv.org/abs/2609.27240">
               <span aria-hidden="true">▤</span> arXiv
             </a>
-            <a class="publication-link" href="https://youtu.be/djCW2AzylMM">
+            <a class="publication-link" href="https://youtu.be/0dG4ImcQ3Rw">
               <span aria-hidden="true">▶</span> Video
             </a>
             <a class="publication-link" href="#interactive-grasps">
@@ -159,21 +159,38 @@
           passively sweeps the ring finger inward for stronger grasp closure.
         </p>
 
-        <figure class="mechanism-video">
-          <video
-            autoplay
-            muted
-            loop
-            playsinline
-            preload="metadata"
-            aria-label="QUAD Hand CAD mechanism animation"
-            src="./assets/videos/cad_mechanism.mp4"
-          ></video>
-          <figcaption>
-            The ulnar coupling mechanism redirects actuator motion toward ring finger
-            grasp closure once the middle finger reaches contact.
-          </figcaption>
-        </figure>
+        <div class="mechanism-videos">
+          <figure>
+            <video
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="QUAD Hand CAD mechanism animation"
+              src="./assets/videos/cad_mechanism.mp4"
+            ></video>
+            <figcaption>
+              The ulnar coupling mechanism redirects actuator motion toward ring finger
+              grasp closure as grip force increases after middle-finger contact.
+            </figcaption>
+          </figure>
+          <figure>
+            <video
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="QUAD Hand tightening its grasp on an apple"
+              src="./assets/videos/apple.mp4"
+            ></video>
+            <figcaption>
+              The fingers stay coupled during a light grasp. Tightening the grip
+              triggers decoupling, and the ring finger closes farther around the apple.
+            </figcaption>
+          </figure>
+        </div>
 
         <figure class="design-figure">
           <img
